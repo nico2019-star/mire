@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>💖 Para Ti</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <!-- INTRO CINEMATOGRÁFICA -->
+    <div class="intro" id="intro">
+      <h1>🎬 HOLLYWOOD STUDIOS</h1>
+      <p>Presenta una historia real 💖</p>
+    </div>
+
+    <!-- PARTICULAS -->
+    <div id="particles"></div>
+
+    <!-- CONTENIDO -->
+    <div class="container" id="main">
+      <h1 class="title">💖 PARA TI 💖</h1>
+
+      <div class="card">
+        <!-- CAMBIA FOTO -->
+        <img src="foto.png" class="photo" />
+
+        <h2 id="text"></h2>
+
+        <div class="buttons">
+          <button onclick="playMusic()">▶ Reproducir</button>
+          <button onclick="secret()">💌 Secreto</button>
+        </div>
+
+        <!-- CAMBIA MUSICA -->
+        <audio id="music" src="Musica.mp3"></audio>
+
+        <p id="msg" class="secret">Eres la escena favorita de mi vida 🎬💖</p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
